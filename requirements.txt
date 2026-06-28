@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pymysql
+sqlalchemy
+pydantic
+pyjwt
+passlib
+bcrypt
+python-multipart
+redis
